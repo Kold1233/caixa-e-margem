@@ -21,11 +21,11 @@
     'https://connect.facebook.net/en_US/fbevents.js');
     fbq('init', '1861086481703609');
     fbq('track', 'PageView');
-    document.addEventListener('click', function(e) {
-      var a = e.target && e.target.closest ? e.target.closest('a[href*="pay.cakto.com.br"]') : null;
-      if (a && typeof fbq === 'function') {
-        fbq('track', 'InitiateCheckout', { value: 29.90, currency: 'BRL' });
-      }
+    fbq('track', 'ViewContent', {
+      content_name: 'Caixa & Margem',
+      content_type: 'product',
+      value: 29.90,
+      currency: 'BRL'
     });
   </script>
   <noscript><img height="1" width="1" style="display:none"
